@@ -1,5 +1,7 @@
 # Architecture Overview
 
+> **This page describes the original standalone design, not the live version.** ARGUS now runs as Cloudflare Pages Functions inside googleadsagent.ai, and `argus.googleadsagent.ai` is not in use. The `workers/` folder and the browser extension described here are not complete in this repo. For the current setup, endpoints and file list, see the [README](https://github.com/itallstartedwithaidea/argus#readme).
+
 ARGUS is a five-layer pipeline built entirely on Cloudflare's edge infrastructure. Every layer is independently deployable and replaceable.
 
 ---
@@ -143,7 +145,7 @@ submissions       — incoming analysis queue + admin status
 watchlist         — profiles being monitored for score changes
 ```
 
-Full schema: [d1_schema.sql](../schema/d1_schema.sql)
+Full schema: [d1_schema.sql](https://github.com/itallstartedwithaidea/argus/blob/main/d1_schema.sql)
 
 ---
 

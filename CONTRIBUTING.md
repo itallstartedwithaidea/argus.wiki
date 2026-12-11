@@ -1,5 +1,7 @@
 # Contributing to ARGUS
 
+> **This page describes the original standalone design, not the live version.** ARGUS now runs as Cloudflare Pages Functions inside googleadsagent.ai, and `argus.googleadsagent.ai` is not in use. The `workers/` folder and the browser extension described here are not complete in this repo. For the current setup, endpoints and file list, see the [README](https://github.com/itallstartedwithaidea/argus#readme).
+
 Thank you for helping make the internet more authentic.
 
 ## What We Need Most
@@ -38,7 +40,7 @@ npm install
 
 # Set up local D1
 wrangler d1 create argus-dev
-wrangler d1 execute argus-dev --file=./schema/d1_schema.sql --local
+wrangler d1 execute argus-dev --file=./d1_schema.sql --local
 
 # Create .dev.vars (local secrets)
 cp .dev.vars.example .dev.vars
@@ -65,7 +67,7 @@ cd pages && npm install && npm run dev
 2. Export: `async function fetchProfile(url, env) → ProfileData`
 3. Add hostname detection to `workers/lib/utils.js` `detectPlatform()`
 4. Add DOM selectors to `extension/content_script.js` `PLATFORM_SELECTORS`
-5. Document in `wiki/Platform-Connectors.md`
+5. Document in the wiki's Architecture Overview
 
 ## Pull Request Process
 

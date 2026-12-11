@@ -13,18 +13,18 @@
 | [Getting Started](Getting-Started) | Installation, setup, first deployment |
 | [Architecture Overview](Architecture-Overview) | Full system design, data flow, component map |
 | [Detection Engines](Detection-Engines) | How each engine works, models used, signal weights |
-| [Scoring System](Scoring-System) | How trust scores are calculated, weights, thresholds |
-| [Admin Dashboard](Admin-Dashboard) | Approval queue, disputes, watchlist |
-| [Public Registry](Public-Registry) | How landing pages work, SEO, URL structure |
-| [Browser Extension](Browser-Extension) | Installation, platform support, badge behavior |
+| [Scoring System](Detection-Engines#score-aggregation) | How trust scores are calculated, weights, thresholds |
+| [Admin Dashboard](API-Reference#admin-endpoints) | Approval queue, disputes, watchlist |
+| [Public Registry](Architecture-Overview) | How landing pages work, SEO, URL structure |
+| [Browser Extension](Getting-Started#step-10--load-the-browser-extension) | Installation, platform support, badge behavior |
 | [API Reference](API-Reference) | All endpoints, request/response schemas |
 | [Dispute System](Dispute-System) | Opt-out flow, evidence tiers, resolution process |
-| [Platform Connectors](Platform-Connectors) | Supported platforms, ingestion methods |
+| [Platform Connectors](Architecture-Overview#data-flow-community-submission) | Supported platforms, ingestion methods |
 | [Legal Framework](Legal-Framework) | Defamation protection, framing, safe harbor |
-| [Cloudflare Setup](Cloudflare-Setup) | D1, R2, KV, Queues, Workers, Pages config |
+| [Cloudflare Setup](Getting-Started#step-3--create-cloudflare-resources) | D1, R2, KV, Queues, Workers, Pages config |
 | [Contributing](Contributing) | How to add engines, platforms, or features |
-| [Roadmap](Roadmap) | What's coming next |
-| [FAQ](FAQ) | Common questions answered |
+| [Roadmap](FAQ-and-Roadmap#now-v10-) | What's coming next |
+| [FAQ](FAQ-and-Roadmap) | Common questions answered |
 
 ---
 

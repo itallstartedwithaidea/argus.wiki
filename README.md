@@ -1,4 +1,7 @@
 # 👁️ ARGUS by googleadsagent.ai
+
+> **This page describes the original standalone design, not the live version.** ARGUS now runs as Cloudflare Pages Functions inside googleadsagent.ai, and `argus.googleadsagent.ai` is not in use. The `workers/` folder and the browser extension described here are not complete in this repo. For the current setup, endpoints and file list, see the [README](https://github.com/itallstartedwithaidea/argus#readme).
+
 ### Algorithmic Authenticity Analysis Platform
 **VirusTotal for fake social media profiles — free, open source, Cloudflare-native**
 
@@ -85,7 +88,7 @@ Paste the IDs from step 2 into `wrangler.toml`.
 
 ### 4. Initialize database
 ```bash
-wrangler d1 execute argus-db --file=./schema/d1_schema.sql
+wrangler d1 execute argus-db --file=./d1_schema.sql
 ```
 
 ### 5. Set secrets

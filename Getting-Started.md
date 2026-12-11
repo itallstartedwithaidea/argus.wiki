@@ -1,5 +1,7 @@
 # Getting Started
 
+> **This page describes the original standalone design, not the live version.** ARGUS now runs as Cloudflare Pages Functions inside googleadsagent.ai, and `argus.googleadsagent.ai` is not in use. The `workers/` folder and the browser extension described here are not complete in this repo. For the current setup, endpoints and file list, see the [README](https://github.com/itallstartedwithaidea/argus#readme).
+
 This guide gets you from zero to a fully deployed ARGUS instance on Cloudflare in under 30 minutes.
 
 ---
@@ -81,7 +83,7 @@ id = "YOUR_KV_ID_HERE"               # ← paste here
 ## Step 5 — Initialize the Database
 
 ```bash
-wrangler d1 execute argus-db --file=./schema/d1_schema.sql
+wrangler d1 execute argus-db --file=./d1_schema.sql
 # Should show: "Executed N statements"
 ```
 
@@ -209,6 +211,6 @@ cd pages && npm run dev
 ## Next Steps
 
 - [Architecture Overview](Architecture-Overview) — understand the full system
-- [Admin Dashboard](Admin-Dashboard) — how to use your approval queue
-- [Browser Extension](Browser-Extension) — customizing badge behavior
+- [Admin Dashboard](API-Reference#admin-endpoints) — how to use your approval queue
+- [Browser Extension](Getting-Started#step-10--load-the-browser-extension) — customizing badge behavior
 - [API Reference](API-Reference) — integrate ARGUS into other tools
